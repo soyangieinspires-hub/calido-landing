@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cálido Resto Bar - Ritual & Sabor en Asunción. Comer, sentir, quedarte. Vení a disfrutar de una experiencia gastronómica única en un ambiente cálido e íntimo.">
+  <meta name="keywords" content="Calido Resto, Calido Asu, Restaurant Asuncion, Restaurante Paraguay, Bar Asuncion, Trading Park, Cocteleria de Autor, Tapas Gourmet">
+  <meta name="author" content="Cálido Resto Bar">
+  <title>Cálido Resto Bar | Ritual & Sabor | Asunción, Paraguay</title>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Favicon (Fallback Emoji/Logo representation) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%237a2518%22/><text y=%22.9em%22 font-size=%2260%22 x=%2216%22 fill=%22white%22 font-family=%22serif%22>C</text></svg>">
+</head>
+<body>
+
+  <!-- Background candle glows for ambiance -->
+  <div class="candle-glow-bg ritual-glow" style="top: 15%; left: 10%;"></div>
+  <div class="candle-glow-bg menu-glow" style="top: 50%; right: 5%;"></div>
+  <div class="candle-glow-bg reservation-glow" style="bottom: 10%; left: 5%;"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo-link" aria-label="Volver al inicio">
+        <div class="logo-img-container">
+          <img src="assets/emblem.png" alt="Cálido Logo" class="logo-img">
+        </div>
+        <div class="brand-name">
+          CÁLIDO
+          <span class="brand-subtitle">Resto Bar</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Menú principal">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#menu" class="nav-link">Nuestra Carta</a></li>
+          <li><a href="#reservas" class="nav-link">Reservas</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+          <li class="nav-btn"><a href="#reservas" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.75rem;">Reservar Mesa</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Toggle -->
+      <div class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Abrir navegación móvil" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/terrace.png" alt="Hermosa terraza de Cálido al aire libre iluminada cálidamente al anochecer" width="1920" height="1080">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-logo-wrapper">
+        <div class="hero-logo">
+          <img src="assets/emblem.png" alt="Cálido Emblema" class="hero-logo-img">
+        </div>
+      </div>
+      <p class="hero-subtitle">Cálido Resto | Ritual & Sabor</p>
+      <h1 class="hero-title">Comer, sentir, <span>quedarte</span></h1>
+      <div class="hero-taglines">
+        <div class="hero-tagline">Sabores para compartir</div>
+      </div>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-outline">Ver Carta</a>
+        <a href="#reservas" class="btn btn-primary">Reservar Mesa</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==========================================
+       NUESTRA CARTA (MENU)
+       ========================================== -->
+  <section class="menu-section section-padding" id="menu">
+    <div class="container">
+      <div class="text-center menu-intro-header">
+        <span class="section-subtitle">La Carta</span>
+        <h2 class="section-title">Sabores para <span>compartir</span></h2>
+        <p class="menu-intro-text">Una cuidada selección de platos de autor y coctelería premium.</p>
+      </div>
+
+      <!-- Menu Tabs -->
+      <div class="menu-tabs" role="tablist" aria-label="Categorías del menú">
+        <button class="menu-tab-btn active" role="tab" aria-selected="true" aria-controls="entradas-panel" id="entradas-tab">Entradas & Tapas</button>
+        <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="principales-panel" id="principales-tab">Platos Fuertes</button>
+        <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="tragos-panel" id="tragos-tab">Coctelería</button>
+        <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="postres-panel" id="postres-tab">Postres</button>
+      </div>
+
+      <!-- Tab Panels Container -->
+      <div class="menu-grid-wrapper">
+        
+        <!-- Tab 1: Entradas/Tapas -->
+        <div class="menu-grid active" id="entradas-panel" role="tabpanel" aria-labelledby="entradas-tab">
+          <div class="menu-featured-card">
+            <img src="assets/table.png" alt="Detalle de mesa bajo luz de velas en Cálido Resto" class="menu-featured-img">
+            <div class="menu-featured-overlay">
+              <span class="menu-featured-tag">El Ritual</span>
+              <h4 class="menu-featured-title">Entradas de Estación</h4>
+            </div>
+          </div>
+          <div class="menu-items-container">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Selección de la Casa I</h3>
+                <span class="menu-item-price">Gs. 45.000</span>
+              </div>
+              <p class="menu-item-desc">Delicada mixtura de ingredientes de estación seleccionados por nuestro chef, infusionados con emulsión aromática y un toque de ahumado al rescoldo.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge recommended">Recomendado</span>
+                <span class="tag-badge local">Firma</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Selección de la Casa II</h3>
+                <span class="menu-item-price">Gs. 52.000</span>
+              </div>
+              <p class="menu-item-desc">Creación artesanal crujiente con ingredientes frescos de la huerta local, acompañados de láminas cremosas y emulsión cítrica de la casa.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge veggie">Vegetariano</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Platos Fuertes -->
+        <div class="menu-grid" id="principales-panel" role="tabpanel" aria-labelledby="principales-tab">
+          <div class="menu-featured-card">
+            <img src="assets/food.png" alt="Alta gastronomía de Cálido Resto" class="menu-featured-img">
+            <div class="menu-featured-overlay">
+              <span class="menu-featured-tag">El Sabor</span>
+              <h4 class="menu-featured-title">Recetas de Autor</h4>
+            </div>
+          </div>
+          <div class="menu-items-container">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Especialidad de la Casa I</h3>
+                <span class="menu-item-price">Gs. 115.000</span>
+              </div>
+              <p class="menu-item-desc">Corte seleccionado premium madurado y cocinado lentamente a las brasas, servido sobre puré rústico y reducción artesanal de hierbas.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge recommended">Destacado</span>
+                <span class="tag-badge local">Firma</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Especialidad de la Casa II</h3>
+                <span class="menu-item-price">Gs. 125.000</span>
+              </div>
+              <p class="menu-item-desc">Pesca seleccionada del día glaseada con notas cítricas y jengibre, servida sobre un risotto cremoso infusionado en aromas del parque.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge recommended">Recomendado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Coctelería -->
+        <div class="menu-grid" id="tragos-panel" role="tabpanel" aria-labelledby="tragos-tab">
+          <div class="menu-featured-card">
+            <img src="assets/cocktail.png" alt="Coctelería de Autor premium en Cálido Resto" class="menu-featured-img">
+            <div class="menu-featured-overlay">
+              <span class="menu-featured-tag">El Espíritu</span>
+              <h4 class="menu-featured-title">Tragos de Autor</h4>
+            </div>
+          </div>
+          <div class="menu-items-container">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Trago de Autor I</h3>
+                <span class="menu-item-price">Gs. 45.000</span>
+              </div>
+              <p class="menu-item-desc">Combinación sofisticada de destilado premium, notas de frutos cítricos seleccionados y una infusión ahumada artesanal.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge recommended">Firma Cálido</span>
+                <span class="tag-badge local">Ahumado</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Trago de Autor II</h3>
+                <span class="menu-item-price">Gs. 42.000</span>
+              </div>
+              <p class="menu-item-desc">Macerado artesanal de hierbas locales seleccionadas, agua tónica cristalina y un perfume cítrico fresco de estación.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge local">Exclusivo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Postres -->
+        <div class="menu-grid" id="postres-panel" role="tabpanel" aria-labelledby="postres-tab">
+          <div class="menu-featured-card">
+            <img src="assets/menu_detail.png" alt="Final dulce en Cálido Resto" class="menu-featured-img">
+            <div class="menu-featured-overlay">
+              <span class="menu-featured-tag">El Cierre</span>
+              <h4 class="menu-featured-title">Postres de la Casa</h4>
+            </div>
+          </div>
+          <div class="menu-items-container">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Postre de la Casa I</h3>
+                <span class="menu-item-price">Gs. 35.000</span>
+              </div>
+              <p class="menu-item-desc">Preparación tibia de chocolate seleccionada, rellena con nuestro centro fluido artesanal y helado cremoso de crema americana.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge recommended">Recomendado</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3 class="menu-item-title">Postre de la Casa II</h3>
+                <span class="menu-item-price">Gs. 38.000</span>
+              </div>
+              <p class="menu-item-desc">Flan artesanal elaborado con huevos de campo y vainilla natural, servido con dulce de leche tradicional y crema batida fresca.</p>
+              <div class="menu-item-footer">
+                <span class="tag-badge local">Clásico</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ATMOSPHERIC GALLERY (STRICTLY NO PEOPLE)
+       ========================================== -->
+  <section class="gallery-section">
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="assets/table.png" alt="Mesa armada en Cálido Resto con flores amarillas y menú sobre madera rústica" width="800" height="1000">
+        <div class="gallery-overlay">
+          <div class="gallery-info">
+            <h5>Luz de Vela e Intimidad</h5>
+            <p>El ambiente perfecto para quedarte</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="assets/cocktail.png" alt="Nuestra Coctelería de Autor con un trago ámbar cítrico aromático" width="600" height="500">
+        <div class="gallery-overlay">
+          <div class="gallery-info">
+            <h5>Coctelería de Autor</h5>
+            <p>Tragos diseñados para inspirar historias</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="assets/terrace.png" alt="Hermosa terraza exterior de Cálido con mesas listas para la noche" width="600" height="500">
+        <div class="gallery-overlay">
+          <div class="gallery-info">
+            <h5>La Terraza al Anochecer</h5>
+            <p>Bajo la calidez de nuestras luces</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       RESERVATIONS
+       ========================================== -->
+  <section class="reservation-section section-padding" id="reservas">
+    <div class="container">
+      <div class="reservation-card">
+        <div class="reservation-header">
+          <span class="section-subtitle">Reservar</span>
+          <h2 class="section-title">Tu <span>Mesa</span></h2>
+          <p>Asegurá tu lugar bajo la luz de las velas.</p>
+        </div>
+
+        <form class="reservation-form" id="reservation-form">
+          <div class="form-group">
+            <label for="name" class="form-label">Nombre Completo</label>
+            <input type="text" id="name" class="form-control" placeholder="Escribí tu nombre..." required>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone" class="form-label">Teléfono de Contacto</label>
+            <input type="tel" id="phone" class="form-control" placeholder="Ej: +595 981 123456" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="date" class="form-label">Fecha del Ritual</label>
+            <input type="date" id="date" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="time" class="form-label">Hora</label>
+            <select id="time" class="form-control" required>
+              <option value="" disabled selected>Seleccioná un horario...</option>
+              <option value="19:00">19:00 hs</option>
+              <option value="19:30">19:30 hs</option>
+              <option value="20:00">20:00 hs</option>
+              <option value="20:30">20:30 hs</option>
+              <option value="21:00">21:00 hs</option>
+              <option value="21:30">21:30 hs</option>
+              <option value="22:00">22:00 hs</option>
+              <option value="22:30">22:30 hs</option>
+              <option value="23:00">23:00 hs</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="guests" class="form-label">Número de Comensales</label>
+            <select id="guests" class="form-control" required>
+              <option value="" disabled selected>Seleccioná la cantidad...</option>
+              <option value="1">1 Persona</option>
+              <option value="2">2 Personas (Ideal parejas)</option>
+              <option value="3">3 Personas</option>
+              <option value="4">4 Personas (Ideal compartir)</option>
+              <option value="5">5 Personas</option>
+              <option value="6">6 Personas o más</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="area" class="form-label">Área de Preferencia</label>
+            <select id="area" class="form-control" required>
+              <option value="" disabled selected>Seleccioná el ambiente...</option>
+              <option value="salon">Salón Interior Íntimo</option>
+              <option value="terraza">Terraza Acogedora (Al aire libre)</option>
+              <option value="barra">Barra del Bar (Cerca de la coctelería)</option>
+              <option value="indiferente">Cualquier ambiente cálido disponible</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="notes" class="form-label">Notas Especiales o Alergias</label>
+            <textarea id="notes" rows="3" class="form-control" placeholder="Escribí si es un cumpleaños, aniversario, alergia, preferencia alimenticia..."></textarea>
+          </div>
+
+          <div class="form-submit-wrapper">
+            <button type="submit" class="btn btn-primary" style="min-width: 250px;">Confirmar Solicitud</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Notification Modal Overlay -->
+  <div class="success-overlay" id="success-overlay">
+    <div class="success-modal">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h3>¡Tu ritual espera!</h3>
+      <p id="success-message">Tu solicitud de reserva para el día <strong></strong> a las <strong></strong> ha sido enviada con éxito. Nos pondremos en contacto al número de teléfono indicado para reconfirmar tu mesa.</p>
+      <button class="btn btn-primary" onclick="document.getElementById('success-overlay').classList.remove('active');">Entendido</button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER / CONTACT & MAP
+       ========================================== -->
+  <footer class="footer" id="contacto">
+    <div class="container footer-grid">
+      
+      <div class="footer-info">
+        <div class="footer-logo-container">
+          <div class="footer-logo-img-container">
+            <img src="assets/emblem.png" alt="Cálido Logo" class="footer-logo-img">
+          </div>
+          <div class="footer-brand">
+            CÁLIDO
+            <span>Ritual & Sabor</span>
+          </div>
+        </div>
+
+        <p class="footer-slogan">"Comer, sentir, quedarte. Sabores diseñados para compartir e inspirar historias alrededor de la mesa."</p>
+        
+        <div class="footer-details">
+          <div class="detail-row">
+            <div class="detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <h6>Ubicación</h6>
+              <p>Trading Park, Av. Santa Teresa,<br>Asunción, Paraguay</p>
+            </div>
+          </div>
+
+          <div class="detail-row">
+            <div class="detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <h6>Horarios de Apertura</h6>
+              <p>Martes a Domingos: 19:00 hs a 01:00 hs<br>Lunes: Cerrado para afinar el ritual</p>
+            </div>
+          </div>
+
+          <div class="detail-row">
+            <div class="detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <h6>Reservas & Contacto</h6>
+              <p><a href="tel:+595981123456">+595 981 123456</a><br><a href="mailto:hola@calidoresbar.com">hola@calidoresbar.com</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vectorized stylized Map Card -->
+      <div class="footer-map-container">
+        <div class="map-visual">
+          <div class="map-streets"></div>
+          <div class="map-pin">
+            <div class="map-pin-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fbf9f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <div class="map-pin-pulse"></div>
+          </div>
+          <div class="map-label">
+            <h5>Cálido Resto Bar</h5>
+            <p>Trading Park, Asunción. Zona de estacionamiento preferencial y accesos confortables.</p>
+          </div>
+          <a href="https://maps.google.com/?q=Trading+Park+Asuncion" target="_blank" rel="noopener noreferrer" class="map-btn">Abrir en Google Maps</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom copyrights -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Cálido Resto Bar. Todos los derechos reservados. | Diseñado con calidez.</p>
+      <div class="social-links">
+        <a href="https://instagram.com/calido.asu" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Seguinos en Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://facebook.com/calido.asu" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Seguinos en Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
